@@ -148,6 +148,7 @@ requires attribution to the European Union, and the raw MT layer is © Lingsoft.
   title     = {{LFBx}: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 {European} Languages},
   author    = {Nojonen, Tapio and
                Barrett, Maria and
+               Burdge, Jonathan and
                Gamba, Federica and
                Ginter, Filip and
                Hlavat{\'y}, Marko and
