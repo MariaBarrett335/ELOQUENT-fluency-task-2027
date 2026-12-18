@@ -1,11 +1,11 @@
 model,type,setting,ET,GA,HU,LT,LV,MT,NL,PL,avg
-Qwen/Qwen3.5-35B-A3B-Base,base,5-shot,0.633,0.713,0.693,0.7,0.76,0.567,0.507,0.747,0.665
-Qwen/Qwen3.5-9B-Base,base,5-shot,0.693,0.58,0.713,0.6,0.753,0.62,0.573,0.673,0.651
-utter-project/EuroLLM1.5-9B-Base,base,5-shot,0.573,0.573,0.573,0.6,0.707,0.547,0.507,0.66,0.592
-swiss-ai/Apertus-v1.5-8B-base,base,5-shot,0.647,0.593,0.633,0.58,0.633,0.5,0.467,0.587,0.58
-allenai/Olmo-3-1025-7B,base,5-shot,0.573,0.533,0.607,0.64,0.58,0.367,0.573,0.527,0.55
-Qwen/Qwen3.5-35B-A3B,instruct,"0-shot, chat template",0.613,0.54,0.547,0.58,0.7,0.513,0.527,0.613,0.579
-allenai/Olmo-3-7B-Instruct,instruct,"0-shot, chat template",0.56,0.493,0.607,0.507,0.66,0.46,0.58,0.613,0.56
-utter-project/EuroLLM1.5-9B-SFT,instruct,"0-shot, chat template",0.507,0.553,0.547,0.48,0.627,0.5,0.54,0.58,0.542
-swiss-ai/Apertus-v1.5-8B,instruct,"0-shot, chat template",0.553,0.407,0.6,0.633,0.613,0.447,0.407,0.513,0.522
-Qwen/Qwen3.5-9B,instruct,"0-shot, chat template",0.54,0.44,0.567,0.527,0.54,0.44,0.487,0.527,0.508
+Qwen/Qwen3.5-35B-A3B-Base,base,5-shot,0.641,0.66,0.672,0.62,0.692,0.59,0.455,0.669,0.625
+Qwen/Qwen3.5-9B-Base,base,5-shot,0.71,0.544,0.664,0.472,0.713,0.597,0.503,0.634,0.605
+utter-project/EuroLLM1.5-9B-Base,base,5-shot,0.538,0.497,0.664,0.634,0.685,0.561,0.552,0.62,0.594
+swiss-ai/Apertus-v1.5-8B-base,base,5-shot,0.669,0.605,0.634,0.563,0.601,0.468,0.476,0.613,0.579
+allenai/Olmo-3-1025-7B,base,5-shot,0.586,0.524,0.612,0.592,0.545,0.424,0.538,0.493,0.539
+allenai/Olmo-3-7B-Instruct,instruct,"0-shot, chat template",0.51,0.476,0.59,0.542,0.636,0.511,0.559,0.599,0.553
+Qwen/Qwen3.5-35B-A3B,instruct,"0-shot, chat template",0.586,0.551,0.507,0.507,0.664,0.554,0.497,0.556,0.553
+swiss-ai/Apertus-v1.5-8B,instruct,"0-shot, chat template",0.559,0.401,0.575,0.613,0.664,0.525,0.413,0.542,0.536
+utter-project/EuroLLM1.5-9B-SFT,instruct,"0-shot, chat template",0.517,0.551,0.507,0.5,0.573,0.504,0.538,0.585,0.534
+Qwen/Qwen3.5-9B,instruct,"0-shot, chat template",0.441,0.456,0.545,0.479,0.594,0.417,0.483,0.493,0.488
