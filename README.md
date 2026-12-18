@@ -109,10 +109,39 @@ ET-0002,A
 gold option, computed per language. The primary score is the macro-average
 over the 8 languages (the unweighted mean of the per-language accuracies), and
 systems are ranked by it. Missing IDs and predictions other than `A` or `B`
-count as wrong. Chance is 0.5.
+count as wrong. Chance is 0.5. Submissions are scored on the single option
+order given in the test file; the gold is balanced between the positions (A in
+571 items, B in 564).
 
 The gold labels for the test set are held out, and submissions are scored by
 the organisers.
+
+**Main leaderboard.** Systems are ranked by macro-averaged accuracy in two
+size tracks:
+
+- **Small:** all models used at inference have at most 10B parameters.
+- **Open:** any size.
+
+Participants report the parameter count of all models used at inference.
+
+**Largest improvement over an official baseline.** A second ranking rewards
+improving a given model rather than scaling up. Participants pick one system
+from the [Baselines](#baselines) table (model and setting) as their starting
+point and must not increase model size: the system must have the same
+parameter count. Fine-tuning, prompting, ensembling of the same model and data
+augmentation are allowed. Improvement is the relative error reduction on the
+macro-average over all 8 languages:
+
+```
+(acc_system - acc_baseline) / (1 - acc_baseline)
+```
+
+where `acc_baseline` is the value in the table for that model and setting.
+Per-language gains are reported but not ranked. The organisers run a paired
+bootstrap over test items against the baseline and report whether the gain is
+significant. With about 140 items per language, differences under about 0.08
+on a single language are within noise, which is why only the macro-average is
+ranked.
 
 **Baselines.** The baselines below were scored with
 [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)
